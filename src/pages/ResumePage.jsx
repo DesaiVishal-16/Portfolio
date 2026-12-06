@@ -31,7 +31,33 @@ const ResumePage = () => {
           </div>
 
           <div className="timeline-list ml-6 border-l-2 border-gray-700">
-            {/* Udayam AI Labs */}
+            {/* Udayam AI Labs - Full Stack */}
+            <div className="timeline-item relative pb-10 pl-8">
+              <div className="absolute -left-[9px] top-0 border-2 border-gray-700 p-1 rounded-full bg-neutral-800">
+                <FaCircle className="fill-yellow-400 text-[8px]" />
+              </div>
+              <div className="flex flex-col gap-2">
+                <h3 className="text-sm sm:text-base text-gray-100 font-semibold">
+                  Full Stack Developer - Udayam AI Labs (Remote)
+                </h3>
+                <span className="text-yellow-500/80 text-xs sm:text-sm font-medium">
+                  Sep 2025 -- Present
+                </span>
+                <ul className="list-disc ml-4 flex flex-col gap-1.5 text-gray-300 text-xs sm:text-base leading-relaxed">
+                  <li>
+                    Developed role-based dashboards using Next.js and Supabase
+                    with RBAC for 2+ user roles, improving Lighthouse
+                    performance score from 65 to 90+.
+                  </li>
+                  <li>
+                    Designed and integrated 10+ RESTful API endpoints to manage
+                    user workflows, reducing average data fetch time by ~30%.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Udayam AI Labs - Web Developer */}
             <div className="timeline-item relative pb-10 pl-8">
               <div className="absolute -left-[9px] top-0 border-2 border-gray-700 p-1 rounded-full bg-neutral-800">
                 <FaCircle className="fill-yellow-400 text-[8px]" />
@@ -41,11 +67,22 @@ const ResumePage = () => {
                   Web Developer Intern - Udayam AI Labs (Remote)
                 </h3>
                 <span className="text-yellow-500/80 text-xs sm:text-sm font-medium">
-                  Aug 2025 -- Present
+                  Aug 2025 -- Sep 2025
                 </span>
-                <p className="text-gray-300 text-xs sm:text-base leading-relaxed">
-                  Redesigned and revamped the entire company website, enhancing UI/UX and overall performance. Designed and developed responsive dashboards for students and teachers/trainers with role-based access and functionality. Developed and integrated an AI-powered chatbot to improve customer engagement and support.
-                </p>
+                <ul className="list-disc ml-4 flex flex-col gap-1.5 text-gray-300 text-xs sm:text-base leading-relaxed">
+                  <li>
+                    Revamped company website UI/UX, achieving a ~40% improvement
+                    in page load speed and raising mobile usability score to 95+.
+                  </li>
+                  <li>
+                    Implemented mobile-first responsive design using Tailwind
+                    CSS, ensuring a consistent experience across 5+ screen sizes.
+                  </li>
+                  <li>
+                    Reduced frontend bundle size by ~25% through code splitting
+                    and removal of unused dependencies.
+                  </li>
+                </ul>
               </div>
             </div>
 
@@ -59,11 +96,18 @@ const ResumePage = () => {
                   Frontend Developer Intern - TechNova Solutions (Remote)
                 </h3>
                 <span className="text-yellow-500/80 text-xs sm:text-sm font-medium">
-                  Jan 2025 -- June 2025
+                  Jan 2025 -- Jun 2025
                 </span>
-                <p className="text-gray-300 text-xs sm:text-base leading-relaxed">
-                  Collaborated with a team to develop dynamic, mobile-responsive UIs using React and Tailwind CSS. Built reusable components and optimized existing codebase to improve performance and maintainability. Worked closely with designers using Figma to implement pixel-perfect UI.
-                </p>
+                <ul className="list-disc ml-4 flex flex-col gap-1.5 text-gray-300 text-xs sm:text-base leading-relaxed">
+                  <li>
+                    Built a library of 15+ reusable React and Tailwind CSS
+                    components, reducing feature development time by ~30%.
+                  </li>
+                  <li>
+                    Optimized component rendering using React.memo and lazy
+                    loading, cutting unnecessary re-renders by ~40%.
+                  </li>
+                </ul>
               </div>
             </div>
           </div>
