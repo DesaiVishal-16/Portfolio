@@ -1,4 +1,25 @@
 import BlogCard from "../components/BlogCard";
+import react19Img from "../assets/react-19-internals.png";
+import reactDomImg from "../assets/react-dom-internals.png";
+
+const blogs = [
+  {
+    BlogImg: react19Img,
+    BlogTitle: "React 19 Internals",
+    BlogDes:
+      "From JSX and Babel to React Elements — how the JSX you write becomes plain JavaScript objects, and what $$typeof really means.",
+    BlogDate: "Mar 25, 2026",
+    BlogLink: "https://medium.com/@vishalxapp/react-19-internals-9729b69d4f5c",
+  },
+  {
+    BlogImg: reactDomImg,
+    BlogTitle: "React DOM Internals",
+    BlogDes:
+      "A deep dive into Fiber, the render phase (beginWork & completeWork), and the commit phase that puts pixels on the screen.",
+    BlogDate: "Apr 18, 2026",
+    BlogLink: "https://medium.com/@vishalxapp/react-dom-internals-d77e13cffa64",
+  },
+];
 
 const BlogPage = () => {
   return (
@@ -7,46 +28,12 @@ const BlogPage = () => {
         Blog
         <span className="block w-6 sm:w-10 h-1 sm:h-1.5 bg-yellow-500 rounded mt-4"></span>
       </h1>
-      <div className="flex flex-col items-center justify-center mt-20 gap-4">
-        <div className="p-6 bg-gray-800/30 rounded-full border border-gray-700/50 backdrop-blur-sm">
-          <svg className="w-12 h-12 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10l4 4v10a2 2 0 01-2 2zM14 4v4h4" />
-          </svg>
-        </div>
-        <div className="text-center">
-          <h2 className="text-gray-300 text-lg sm:text-xl font-medium">No blogs yet</h2>
-          <p className="text-gray-500 text-sm sm:text-base mt-1">Will upload soon. Stay tuned!</p>
-        </div>
-      </div>
 
-      {/* 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center mt-5 overflow-y-auto h-screen hide-scrollbar scroll-smooth pb-96">
-        <BlogCard
-          BlogImg="https://codewithsadee.github.io/vcard-personal-portfolio/assets/images/blog-1.jpg"
-          BlogTitle="TypeScript"
-          BlogDes="dddd"
-          BlogDate="June 23 2024"
-        />
-        <BlogCard
-          BlogImg="https://codewithsadee.github.io/vcard-personal-portfolio/assets/images/blog-1.jpg"
-          BlogTitle="TypeScript"
-          BlogDes="dddd"
-          BlogDate="June 23 2024"
-        />
-        <BlogCard
-          BlogImg="https://codewithsadee.github.io/vcard-personal-portfolio/assets/images/blog-1.jpg"
-          BlogTitle="TypeScript"
-          BlogDes="dddd"
-          BlogDate="June 23 2024"
-        />
-        <BlogCard
-          BlogImg="https://codewithsadee.github.io/vcard-personal-portfolio/assets/images/blog-1.jpg"
-          BlogTitle="TypeScript"
-          BlogDes="dddd"
-          BlogDate="June 23 2024"
-        />
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-start mt-5 max-w-4xl">
+        {blogs.map((blog) => (
+          <BlogCard key={blog.BlogLink} {...blog} />
+        ))}
       </div>
-      */}
     </div>
   );
 };
